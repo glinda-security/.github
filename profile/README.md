@@ -10,7 +10,7 @@ Glinda helps teams without a dedicated security specialist understand and track 
 
 | Project | What it is | Status |
 |---|---|---|
-| [**glinda**](https://github.com/glinda-security/glinda) | The platform: app management, scope and authorization, scan history, reports and integrations | concept |
+| **glinda** | The platform: app management, scope and authorization, scan history, reports and integrations (not open source) | concept |
 | [**dorothy**](https://github.com/glinda-security/dorothy) | Analysis engine: web security checks and findings | concept |
 | [**toto**](https://github.com/glinda-security/toto) | Discovery engine: maps the routes and observable surface of an app | concept |
 
@@ -25,10 +25,8 @@ Automated checks do not replace a professional security audit and cannot guarant
 
 ## Open source
 
-The public projects are licensed under the [GNU AGPL v3.0](https://www.gnu.org/licenses/agpl-3.0.html). We are not accepting code contributions yet, but issues and discussion are welcome.
+The engines, **Dorothy** and **Toto**, are open source under the [GNU AGPL v3.0](https://www.gnu.org/licenses/agpl-3.0.html). The Glinda platform and some extended modules are proprietary. We are not accepting code contributions yet, but issues and discussion are welcome.
 
 ## Links
 
 🌐 [glinda.dev](https://glinda.dev) (coming soon) · ✉️ [contato@glinda.dev](mailto:contato@glinda.dev)
-
-🇧🇷 Em português: veja o [README do projeto principal](https://github.com/glinda-security/glinda/blob/main/README.pt-BR.md).
