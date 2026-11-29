@@ -1,0 +1,67 @@
+name: Feedback / use case
+description: Tell us how you check the security of your apps and what would help you.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Glinda is an early concept and we are still learning what is genuinely useful. Honest answers, including "I would not use this", help us the most.
+
+        **Please do not paste secrets, tokens, or private URLs here.**
+  - type: dropdown
+    id: who
+    attributes:
+      label: Which best describes you?
+      options:
+        - Solo developer or indie hacker
+        - I build apps with AI coding tools
+        - Agency or freelancer
+        - Small team or startup
+        - Security professional
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you check the security of your apps today?
+      description: Tools, habits, or "I don't". All answers are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: pain
+    attributes:
+      label: What is confusing, slow, or painful about it?
+    validations:
+      required: false
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you want a tool like Glinda to tell you?
+      description: For example, which problems you would want to be warned about, and how you would like the answer to look.
+    validations:
+      required: false
+  - type: dropdown
+    id: usage
+    attributes:
+      label: How often would you use something like this?
+      options:
+        - Before or after every release
+        - Occasionally
+        - Not sure yet
+        - Probably never
+    validations:
+      required: false
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I did not include secrets, tokens, or private information.
+          required: true

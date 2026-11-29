@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/glinda-security/.github/blob/main/SECURITY.md
+    about: Please report security problems privately by email. Do not open a public issue.
+  - name: Get help or ask something else
+    url: https://github.com/glinda-security/.github/blob/main/SUPPORT.md
+    about: See where to go for each kind of question.
