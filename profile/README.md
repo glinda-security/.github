@@ -1,3 +1,5 @@
+![Banner of the Glinda family: the marks of Toto, Dorothy and Glinda](https://raw.githubusercontent.com/glinda-security/.github/main/profile/banner.png)
+
 # Glinda
 
 **Web application security for people who build with AI and don't want to become security experts.**
