@@ -2,7 +2,7 @@
 
 **Web application security for people who build with AI and don't want to become security experts.**
 
-Glinda helps teams without a dedicated security specialist understand and track the security of the web apps they own. Point it at an app you are authorized to test, and it tells you, in plain language, what was found, why it matters, what to fix first, and whether the fix worked.
+Glinda helps teams without a dedicated security specialist understand and track the security of the web apps they own. You run its open source tools from your terminal against an app you are authorized to test and send the results to your Glinda account. It tells you, in plain language, what was found, why it matters, what to fix first, and whether the fix worked.
 
 > ⚠️ **Early concept.** Nothing here is usable yet. There is no released code, and the idea has not been validated with real users. These repositories describe the direction, not existing features.
 
@@ -10,8 +10,8 @@ Glinda helps teams without a dedicated security specialist understand and track 
 
 | Project | What it is | Status |
 |---|---|---|
-| **glinda** | The platform: app management, scope and authorization, scan history, reports and integrations (not open source) | concept |
-| [**dorothy**](https://github.com/glinda-security/dorothy) | Analysis engine: web security checks and findings | concept |
+| **glinda** | The platform, a hosted web service: app management, scope and authorization, scan history, AI review, reports and integrations (not open source) | concept |
+| [**dorothy**](https://github.com/glinda-security/dorothy) | Checks engine: a command-line tool that runs web security checks and keeps the evidence | concept |
 | [**toto**](https://github.com/glinda-security/toto) | Discovery engine: maps the routes and observable surface of an app | concept |
 
 ## Principles
