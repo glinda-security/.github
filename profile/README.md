@@ -25,10 +25,14 @@ Glinda helps teams without a dedicated security specialist understand and track 
 
 Automated checks do not replace a professional security audit and cannot guarantee that an application is free of vulnerabilities.
 
+## Technology
+
+The implementation language and tooling have not been chosen yet.
+
 ## Open source
 
 The engines, **Dorothy** and **Toto**, are open source under the [GNU AGPL v3.0](https://www.gnu.org/licenses/agpl-3.0.html). The Glinda platform and some extended modules are proprietary. We are not accepting code contributions yet, but issues and discussion are welcome.
 
 ## Links
 
-🌐 [glinda.dev](https://glinda.dev) (coming soon) · ✉️ [contato@glinda.dev](mailto:contato@glinda.dev)
+🌐 [glinda.dev](https://glinda.dev) · 💬 Discussions on [dorothy](https://github.com/glinda-security/dorothy/discussions) and [toto](https://github.com/glinda-security/toto/discussions) · 🔒 [Security policy](https://github.com/glinda-security/.github/blob/main/SECURITY.md) · ✉️ [contato@glinda.dev](mailto:contato@glinda.dev)
