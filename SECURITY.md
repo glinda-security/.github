@@ -8,7 +8,12 @@ Glinda is a security project, so we take reports about its own security seriousl
 
 **Please do not open a public issue for a security problem.**
 
-Send an email to **[contato@glinda.dev](mailto:contato@glinda.dev)** with the subject starting with `[security]`. Include, as far as you can:
+You can report in either of two ways:
+
+1. **Privately on GitHub (preferred).** Open the **Security** tab of the affected repository and choose **Report a vulnerability**: [dorothy](https://github.com/glinda-security/dorothy/security/advisories/new), [toto](https://github.com/glinda-security/toto/security/advisories/new) or [website](https://github.com/glinda-security/website/security/advisories/new). Only the maintainers can see the report.
+2. **By email**, for everything else, including the private `glinda` repository: write to **[contato@glinda.dev](mailto:contato@glinda.dev)** with the subject starting with `[security]`.
+
+Either way, include, as far as you can:
 
 - which project is affected (`glinda`, `dorothy`, `toto`, or the website);
 - a description of the problem and its potential impact;
